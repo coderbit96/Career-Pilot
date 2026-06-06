@@ -1,0 +1,28 @@
+=5001 : The term '=5001' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:1
++ ='5001'; ='http://127.0.0.1:5174'; ='true'; Set-Location 'C:\Users\Jo ...
++ ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=5001:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+=http://127.0.0.1:5174 : The term '=http://127.0.0.1:5174' is not recognized as the name of a cmdlet, function, script 
+file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct 
+and try again.
+At line:1 char:10
++ ='5001'; ='http://127.0.0.1:5174'; ='true'; Set-Location 'C:\Users\Jo ...
++          ~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=http://127.0.0.1:5174:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+=true : The term '=true' is not recognized as the name of a cmdlet, function, script file, or operable program. Check 
+the spelling of the name, or if a path was included, verify that the path is correct and try again.
+At line:1 char:36
++ ='5001'; ='http://127.0.0.1:5174'; ='true'; Set-Location 'C:\Users\Jo ...
++                                    ~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (=true:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+MONGODB_URI is not set. Using in-memory user role store for this process.
+MONGODB_URI is not set. Using in-memory user role store for this process.
+MONGODB_URI is not set. Using in-memory user role store for this process.
